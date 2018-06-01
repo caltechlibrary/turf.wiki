@@ -4,4 +4,4 @@
 ```
 python -m pip install cx_Freeze
 ```
-If an error about Microsoft Visuall C++ 14.0 being required, it means the Microsoft Visual C++ Build Tools need to be installed. Proceed to find them from Microsoft, and 
+If an error about Microsoft Visuall C++ 14.0 being required, it means the Microsoft Visual C++ Build Tools need to be installed. Proceed to [find them on Microsoft's website](https://www.visualstudio.com/downloads/#build-tools-for-visual-studio-2017), and install them.
